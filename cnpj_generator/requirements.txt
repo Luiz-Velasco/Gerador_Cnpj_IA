@@ -1,0 +1,3 @@
+# Dependências para o gerador de massa de CNPJ
+google-genai
+python-dotenv

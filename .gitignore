@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Secrets
+.env
+*.env
+KEY.env
+
+# Outputs gerados pelo gerador (não versionar massa)
+cnpj_generator/saida/*
+!cnpj_generator/saida/.gitkeep
+cnpj_generator/massa_cnpj.txt
